@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="48"
+   height="48"
+   viewBox="0 0 12.7 12.7"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <linearGradient
+       id="swatch1">
+      <stop
+         style="stop-color:#d4a017;stop-opacity:1;"
+         offset="0"
+         id="stop1" />
+    </linearGradient>
+  </defs>
+  <g
+     id="layer1">
+    <circle
+       style="fill:#f2e8d5;fill-opacity:1;stroke:#6d2735;stroke-width:0.62332;stroke-dasharray:none;stroke-opacity:1"
+       id="path1"
+       cx="6.2689772"
+       cy="5.6850901"
+       r="4.9628234" />
+    <ellipse
+       style="fill:none;fill-opacity:1;stroke:#c4a86f;stroke-width:0.395997;stroke-dasharray:0.395997, 0.791992;stroke-dashoffset:0;stroke-opacity:1"
+       id="circle2"
+       cx="6.3153305"
+       cy="5.6210241"
+       rx="3.6981752"
+       ry="3.6613834" />
+    <ellipse
+       style="fill:none;fill-opacity:1;stroke:#c4a86f;stroke-width:0.264583;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="ellipse3"
+       cx="6.2419701"
+       cy="5.6310749"
+       rx="2.4709215"
+       ry="2.4463391" />
+    <circle
+       style="fill:#6d2735;fill-opacity:1;stroke:none;stroke-width:0.264583;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="path3"
+       cx="6.2927604"
+       cy="5.6445775"
+       r="1.3503776" />
+    <ellipse
+       style="fill:#c4a86f;fill-opacity:1;stroke:none;stroke-width:0.264583;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="path4"
+       cx="6.3062634"
+       cy="5.6985931"
+       rx="0.60766983"
+       ry="0.5941661" />
+  </g>
+</svg>

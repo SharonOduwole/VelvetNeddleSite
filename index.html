@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Velvet Needle by Sharon</title>
+    <link rel="stylesheet" href="styles/w3.css">
+    <link rel="stylesheet" href="styles/vinyl.css">
+    <script src="scripts/records.js" defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+</head>
+<body>
+    <!--NAVIGATION-->
+    <div class="w3-top">
+    <div class="w3-bar">
+        <span class="brand w3-bar-item w3-mobile">The Velvet Needle by Sharon</span>
+        <span class="w3-right w3-mobile">
+        <a href="#" class="w3-bar-item w3-button w3-mobile">Home</a>
+        <a href="#about" class="w3-bar-item w3-button w3-mobile">About</a>
+        <a href="#packages" class="w3-bar-item w3-button w3-mobile">Shop</a>
+        <a href="#contact" class="w3-bar-item w3-button w3-mobile">Contact</a>
+        </span>
+      </div>
+    </div>
+
+    <!--SHOPWINDOW-->
+<section class="shopwindow">
+    <div class="w3-container w3-center">
+        <h1 class="w3-animate-opacity">The Velvet Needle by Sharon</h1>
+        <hr>
+        <p class="w3-animate-opacity">Cupidatat mollit consectetur irure sint consequat id. Est sunt officia eu occaecat. Minim eiusmod ipsum aliquip consequat dolore cupidatat voluptate mollit anim ex proident aute mollit nostrud. Id culpa amet ullamco labore quis voluptate. Veniam ea minim in non quis aliquip.</p>
+    </div>
+</section>
+
+<!--SECTION 1 HOME-->
+<section class="section" style="background-color: #6D2735; color: #F2E8D5;">
+    <div class="w3-container w3-center">
+        <img src="images/vinyl-icon.svg" alt="Vinyl Icon" class="vinyl-spin" style="width: 80px; height: 80px;">
+        <h2>Where Music Finds Its Groove</h2>
+        <p>Ad nulla minim tempor aute anim quis veniam magna amet officia deserunt.</p>   
+
+    </div>
+</section>
+
+<!--SECTION 2 FROM THE ARCHIVES-->
+<section class="w3-container vintage-section w3-center w3-hover-opacity" >
+    <div class="w3-container w3-center">
+        <img src="images/vinyl-player.svg" class="vinyl-animation" style="width: 60px; height:60px;" alt="Record Player Icon">
+        <h2 class="w3-text-dark-grey">From The Archives</h2>
+        <p class="w3-text-grey">Ad nulla minim tempor aute anim quis veniam magna amet officia deserunt.</p>   
+        
+    </div>
+</section>
+
+<!--ABOUT-->
+<section id=about class="section" style="background: #F2E8D5 url('https://www.transparenttextures.com/patterns/cream-paper.png');">
+    <div class="w3-container">
+        <div class="w3-row-padding">
+            <div class="w3-col m5">
+                <img class="mySlides" src="images/image.jpg">
+                <img class="mySlides" src="images/image1.jpg">
+                <img class="mySlides" src="images/image2.jpg">
+                <img class="mySlides" src="images/image3.jpg">
+            </div>
+
+            <div class="w3-col m7">
+                <button onclick="accFunction('story')" class="w3-button w3-block w3-center-align" style="background-color:#6D2735; color:#F2E8D5">
+                    <i class="fas fa-compact-disc w3-margin-right"></i>
+                    <b>How the Needle Drops</b>
+                </button>
+                <div id="story" class="w3-container w3-hide" style="background-color:#F2E8D5">
+                    <h3 class="w3-text-dark-grey">Our Founding Story</h3>
+                    <p class="w3-text-grey">Cupidatat eu occaecat mollit labore et. Reprehenderit dolore minim consectetur esse eiusmod incididunt ad anim occaecat proident eiusmod. Non Lorem aliqua exercitation aliquip nulla.</p>
+                </div>
+
+                <button onclick="accFunction('archives')" class="w3-button w3-block w3-center-align" style="background-color:#6D2735; color:#F2E8D5">
+                    <i class="fas fa-compact-disc w3-margin-right"></i>
+                    <b>The Archive</b>
+                </button>
+                <div id="archives" class="w3-container w3-hide" style="background-color:#F2E8D5">
+                    <h3 class="w3-text-dark-grey">Collection Highlights</h3>
+                    <p class="w3-text-grey">Cupidatat eu occaecat mollit labore et. Reprehenderit dolore minim consectetur esse eiusmod incididunt ad anim occaecat proident eiusmod. Non Lorem aliqua exercitation aliquip nulla.</p>
+                </div>
+
+                <button onclick="accFunction('future')" class="w3-button w3-block w3-center-align" style="background-color:#6D2735; color:#F2E8D5">
+                    <i class="fas fa-compact-disc w3-margin-right"></i>
+                    <b>From Our Turntables to Yours</b>
+                </button>
+                <div id="future" class="w3-container w3-hide" style="background-color:#F2E8D5">
+                    <h3 class="w3-text-dark-grey">Our Community Vision...</h3>
+                    <p class="w3-text-grey">Cupidatat eu occaecat mollit labore et. Reprehenderit dolore minim consectetur esse eiusmod incididunt ad anim occaecat proident eiusmod. Non Lorem aliqua exercitation aliquip nulla.</p>
+                </div>
+                    
+            </div>
+        </div>
+    </div>
+</section>
+
+<!--GALLERY-->
+<section id=gallery class="section" style="background: #F2E8D5 url('https://www.transparenttextures.com/patterns/cream-paper.png');">
+    <div class="w3-container w3-center">
+        <div class="w3-row-padding">
+
+            <div class="w3-col m6">
+                <video width="320" height="240" controls>
+                    <source src="videos/recordplayer.mp4" type="video/mp4">
+                    <source src="movie.ogg" type="video/ogg">
+                  Your browser does not support the video tag.
+                  </video>
+            </div>
+
+            <div class="w3-col m6">
+                <video width="320" height="240" controls>
+                    <source src="videos/recordplayer.mp4" type="video/mp4">
+                    <source src="movie.ogg" type="video/ogg">
+                  Your browser does not support the video tag.
+                  </video>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!--SHOP HEADING-->
+<section id=packages class="section w3-hover-opacity" style="background-color: #6D2735; color: #F2E8D5;">
+    <div class="w3-container w3-center">
+        <h1>The Wax Library</h1>
+        <p>Ad nulla minim tempor aute anim quis veniam magna amet officia deserunt.</p>   
+
+    </div>
+</section>
+
+<!--SHOP-->
+<section class="section" style="background: #F2E8D5 url('https://www.transparenttextures.com/patterns/cream-paper.png');">
+    <div class="w3-container w3-center">
+        <div class="w3-row">
+
+            <div class="w3-col m3">
+                <i class="fas fa-guitar w3-xxxlarge w3-padding-small" style="background-color: #6D2735; color: #F2E8D5"></i>
+                <h3 class="w3-text-dark-grey">New Arrivals</h3>
+            </div>
+
+            <div class="w3-col m3">
+                <i class="fas fa-music w3-xxxlarge w3-padding-small" style="background-color: #6D2735; color: #F2E8D5"></i>
+                <h3 class="w3-text-dark-grey">Genre Collections</h3>
+            </div>
+
+            <div class="w3-col m3">
+                <i class="fas fa-record-vinyl w3-xxxlarge w3-padding-small" style="background-color: #6D2735; color: #F2E8D5"></i>
+                <h3 class="w3-text-dark-grey">Vintage Vinyls</h3>
+            </div>
+
+            <div class="w3-col m3">
+                <i class="fas fa-compact-disc w3-xxxlarge w3-padding-small" style="background-color: #6D2735; color: #F2E8D5"></i>
+                <h3 class="w3-text-dark-grey">Rare Finds</h3>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!--SHOP HEADING-->
+<section id=contact class="section w3-hover-opacity" style="background-color: #C4A86F; color: #6D2735;">
+    <div class="w3-container w3-center">
+        <i class="fas fa-phone w3-margin-left"></i>
+        <h1 class="w3-text-dark-grey" style="font-family: 'Times New Roman', serif;">Contact the Curators</h1>
+        <p class="w3-text-dark-grey">We spin at 33 RPM (but answer at lightning speed)</p>   
+    </div>
+</section>
+
+<!--CONTACT-->
+<section class="section" style="background: #F2E8D5 url('https://www.transparenttextures.com/patterns/cream-paper.png');">
+<div class="w3-container">
+
+    <div class="w3-container" style="background-color: #6D2735; color: #F2E8D5;">
+        <h2>Contact Us</h2>
+    </div>
+
+    <form class="w3-container">
+
+        <label style="color: #6D2735"><b>First Name</b></label>
+        <input class="w3-input w3-border" type="text">
+         
+        <label style="color: #6D2735"><b>Last Name</b></label>
+        <input class="w3-input w3-border" type="text">
+
+        <label style="color: #6D2735"><b>Email</b></label>
+        <input class="w3-input w3-border" type="text">    
+        
+        <br>
+        <button class="w3-btn w3-padding" style="background-color: #6D2735; color: #F2E8D5; font-family: 'Times New Roman', Times, serif; text-transform: uppercase;">Submit</button>
+         <br>
+         <br>
+        </form>
+
+</div>
+</section>
+
+<!--FOOTER-->
+<footer class="w3-padding-large w3-center" style="background-color: #6D2735; color: #F2E8D5;">
+    <p>The Velvet Needle By Sharon &copy; 2025</p>
+</footer>
+
+
+</body>
+</html>
